@@ -1,7 +1,7 @@
 **2: Cultural Policy**
 
 **2.A. Core Values:**
-> FairLens AI
+> FairLens AI values employees that do honest work.
 
 **2.B. Motivation:**
 > 
