@@ -1,7 +1,17 @@
 **2: Cultural Policy**
 
 **2.A. Core Values:**
-> FairLens AI values employees that do honest work, and should embody the core values of fairness, transparency, accountability respect for privacy, and curiosity. 
+> FairLens AI values employees that do honest work, and should embody the core values of fairness, transparency, accountability, respect for privacy, and curiosity. 
+
+>
+ 
+>
+ 
+>
+ 
+>
+ 
+> 
 
 **2.B. Motivation:**
 > 
