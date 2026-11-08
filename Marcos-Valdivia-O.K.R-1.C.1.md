@@ -29,6 +29,7 @@
   
 <img width="2800" height="615" alt="11468" src="https://github.com/user-attachments/assets/b58af4ef-9712-403d-8425-be458180dce6" />
 
+Stakeholder|Financial Risk|privacy Risk|Conflicting Interest Risk|Violation of Rights
 
 * FairLens AI financial risks are high because if it delivers a subpar product when customers use its service they may lose customers, investors, and/or income, which the loss of any may lead to loss in employees jobs. The privacy risks are moderate due to them needing to protect whatever data they receive and store from customers, any data leaks could damage the company image leading to future losses. The risks from conflicts of interests are high if FairLens chooses to satisfy customers instead of providing a reliable product. The risks from the violation of rights is high due to the possibility of FairLens AI delivering a product that does not do as advertised and allows the AI systems being audited to negatively affect the people that they are used on.
 
