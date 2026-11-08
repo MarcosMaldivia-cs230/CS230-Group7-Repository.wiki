@@ -14,7 +14,7 @@
 > Since AI is always changing and quickly too, we need FairLens employees who are curious and research the ever changing AI systems for vulnerabilities and risks in order to prevent them.
 
 **2.B. Motivation:**
-> 
+> The leading motivation of FairLens AI is to become a company of honest AI auditors and not become a stamp that companies think substitutes being legally compliant. FairLens should be a workplace where people are allowed to disagree with each other to encourage genuine discussion and debate over how their decision made over AI may impact others. The last thing Fairlens AI should be is like the companies we were created to audit, where speed is the priority over quality and things break because someone missed a risk that was easliy averted.
 
 **2.C. Summary:**
 > 1. Fair
