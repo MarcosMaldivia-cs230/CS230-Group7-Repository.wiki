@@ -26,28 +26,8 @@
 > There are a few ethical impacts/issues that can arise from starting an AI auditing business; such as businesses using FairLens AI and believing that alone is enough to be compliant with the necessary AI laws, but it’s not and believing that it is is dangerous. In [1] shows how risk assessment tools may be problematic so they should be monitored for error. 
 
 > Another ethical issue comes from what data FairLens AI stores on their cloud servers. If the companies that use the FairLens service give too much personal data then a data leak could expose some seriously sensitive data. A third ethical issue would be companies using the FairLens service to appear like they are willing to be compliant to AI laws, and using that appearance to ignore meaningful change.  
-
-Stakeholder
-Financial Risk
-Privacy Risk
-Conflicting Interest Risk 
-Violation of Rights
-FairLens AI
-High 
-Mid 
-High 
-High 
-Customers 
-Mid
-High 
-High 
-High 
-Regulators 
-Low 
-Mid 
-Low 
-High 
-
+  
+<img width="615" height="2800" alt="11468" src="https://github.com/user-attachments/assets/3ab0e63d-2ab9-454d-8857-ac80172d077b" />
 
 * FairLens AI financial risks are high because if it delivers a subpar product when customers use its service they may lose customers, investors, and/or income, which the loss of any may lead to loss in employees jobs. The privacy risks are moderate due to them needing to protect whatever data they receive and store from customers, any data leaks could damage the company image leading to future losses. The risks from conflicts of interests are high if FairLens chooses to satisfy customers instead of providing a reliable product. The risks from the violation of rights is high due to the possibility of FairLens AI delivering a product that does not do as advertised and allows the AI systems being audited to negatively affect the people that they are used on.
 
