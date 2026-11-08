@@ -6,10 +6,17 @@
 	The second part experiment will be a pre-test and a post-test survey that will measure the perception of the customers and comparing results before and after using FairLens AI and whether using it actually improves the customers ability to the risks from the AIs they use and maintaining accountability. 
 > * The pre-test survey will ask for a short answer about what their expectations on what FairLens AI will do for them
 > * The post-test will ask: 
+
 > > a. Are you satisfied with the results?
+
 > > b. Was FairLens easy to use?
+
 > > c. Was the audit trail easy to understand?
+
 > > d. Were the suggested fixes helpful?
+
 > > e. Were there any issues they expected to see in the report that weren’t there.
+
 > > f. Would you recommend FairLens to other organizations that use AI.
+
 > > g. Are there any changes that could help FairLens AI become a better product.
