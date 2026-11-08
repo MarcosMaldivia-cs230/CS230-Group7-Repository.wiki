@@ -3,6 +3,7 @@
 
 **1.C.1.2 OKR 1 Metric(s) with Experiment(s)**
 > 	The first experiment will be a test implementation of the FairLens AI system where the customer will perform an audit on an AI system that they actively use and have already produced their own audit report. The report produced by FairLens will then be reviewed by a FairLens employee trained to review the audit reports for completeness and existing errors and both will be compared and examined to see if FairLens produced a better report or what would be needed to get FairLens to an equal level.
+
 > 	The second part experiment will be a pre-test and a post-test survey that will measure the perception of the customers and comparing results before and after using FairLens AI and whether using it actually improves the customers ability to the risks from the AIs they use and maintaining accountability. 
 * The pre-test survey will ask for a short answer about what their expectations on what FairLens AI will do for them
 * The post-test will ask: 
@@ -23,7 +24,8 @@
 
 **1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)**
 > There are a few ethical impacts/issues that can arise from starting an AI auditing business; such as businesses using FairLens AI and believing that alone is enough to be compliant with the necessary AI laws, but it’s not and believing that it is is dangerous. In [1] shows how risk assessment tools may be problematic so they should be monitored for error. 
-Another ethical issue comes from what data FairLens AI stores on their cloud servers. If the companies that use the FairLens service give too much personal data then a data leak could expose some seriously sensitive data. A third ethical issue would be companies using the FairLens service to appear like they are willing to be compliant to AI laws, and using that appearance to ignore meaningful change.  
+
+> Another ethical issue comes from what data FairLens AI stores on their cloud servers. If the companies that use the FairLens service give too much personal data then a data leak could expose some seriously sensitive data. A third ethical issue would be companies using the FairLens service to appear like they are willing to be compliant to AI laws, and using that appearance to ignore meaningful change.  
 
 Stakeholder
 Financial Risk
@@ -47,9 +49,11 @@ Low
 High 
 
 
-FairLens AI financial risks are high because if it delivers a subpar product when customers use its service they may lose customers, investors, and/or income, which the loss of any may lead to loss in employees jobs. The privacy risks are moderate due to them needing to protect whatever data they receive and store from customers, any data leaks could damage the company image leading to future losses. The risks from conflicts of interests are high if FairLens chooses to satisfy customers instead of providing a reliable product. The risks from the violation of rights is high due to the possibility of FairLens AI delivering a product that does not do as advertised and allows the AI systems being audited to negatively affect the people that they are used on.
-Customers face a moderate financial risk as they spend money on a product that is meant to find bias, privacy risks, and negative results from the AI tools that they use. The privacy risk they run is high as they upload data to complete a compliance report and record an audit trail, and should a data leak occur any sensitive data or personal information may be at risk. The conflict of interest could also be high if customers decide to use FairLens AI to appear compliant to AI laws but not actually doing anything to correct existing issues. The risk of the violation of rights is quite high because if the AI being audited are found to not be fair or unbiased in their tasks then they could negatively impact people. 
-Regulators bear low financial risk as they only allocate resources to investigating whether FairLens AI is reliable in the service they provide and nothing else. Their privacy risk is moderate due to being exposed to whatever sensitive/personal data. The risk from conflicting interests is low as they are meant to be an impartial party. Finally the risks from violation of rights could be high if too many incomplete reports are given by FairLens then fixes to any issues present in AI systems may do nothing.
+* FairLens AI financial risks are high because if it delivers a subpar product when customers use its service they may lose customers, investors, and/or income, which the loss of any may lead to loss in employees jobs. The privacy risks are moderate due to them needing to protect whatever data they receive and store from customers, any data leaks could damage the company image leading to future losses. The risks from conflicts of interests are high if FairLens chooses to satisfy customers instead of providing a reliable product. The risks from the violation of rights is high due to the possibility of FairLens AI delivering a product that does not do as advertised and allows the AI systems being audited to negatively affect the people that they are used on.
+
+* Customers face a moderate financial risk as they spend money on a product that is meant to find bias, privacy risks, and negative results from the AI tools that they use. The privacy risk they run is high as they upload data to complete a compliance report and record an audit trail, and should a data leak occur any sensitive data or personal information may be at risk. The conflict of interest could also be high if customers decide to use FairLens AI to appear compliant to AI laws but not actually doing anything to correct existing issues. The risk of the violation of rights is quite high because if the AI being audited are found to not be fair or unbiased in their tasks then they could negatively impact people. 
+
+* Regulators bear low financial risk as they only allocate resources to investigating whether FairLens AI is reliable in the service they provide and nothing else. Their privacy risk is moderate due to being exposed to whatever sensitive/personal data. The risk from conflicting interests is low as they are meant to be an impartial party. Finally the risks from violation of rights could be high if too many incomplete reports are given by FairLens then fixes to any issues present in AI systems may do nothing.
 
 
 **1.C.1.4 OKR 1 Ethical Safeguards**
