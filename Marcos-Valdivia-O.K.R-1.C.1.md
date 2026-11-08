@@ -7,8 +7,8 @@
 **1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)**
 > 	The first experiment will be a test implementation of the FairLens AI system where the customer will perform an audit on an AI system that they actively use and have already produced their own audit report. The report produced by FairLens will then be reviewed by a FairLens employee trained to review the audit reports for completeness and existing errors and both will be compared and examined to see if FairLens produced a better report or what would be needed to get FairLens to an equal level
 	The second part experiment will be a pre-test and a post-test survey that will measure the perception of the customers and comparing results before and after using FairLens AI and whether using it actually improves the customers ability to the risks from the AIs they use and maintaining accountability. 
-> * The pre-test survey will ask for a short answer about what their expectations on what FairLens AI will do for them
-> * The post-test will ask: 
+* The pre-test survey will ask for a short answer about what their expectations on what FairLens AI will do for them
+* The post-test will ask: 
 
 > > a. Are you satisfied with the results?
 
