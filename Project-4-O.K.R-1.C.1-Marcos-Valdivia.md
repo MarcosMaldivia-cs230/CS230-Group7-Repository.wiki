@@ -27,9 +27,7 @@
 
 > Another ethical issue comes from what data FairLens AI stores on their cloud servers. If the companies that use the FairLens service give too much personal data then a data leak could expose some seriously sensitive data. A third ethical issue would be companies using the FairLens service to appear like they are willing to be compliant to AI laws, and using that appearance to ignore meaningful change.  
   
-<img width="2800" height="615" alt="11468" src="https://github.com/user-attachments/assets/b58af4ef-9712-403d-8425-be458180dce6" />
-
-Stakeholder|Financial Risk|privacy Risk|Conflicting Interest Risk|Violation of Rights
+<img width="1546" height="370" alt="Screenshot 2026-11-11 144655" src="https://github.com/user-attachments/assets/b144e743-1e7b-4279-b8dc-f62fd2fa9991" />
 
 * FairLens AI financial risks are high because if it delivers a subpar product when customers use its service they may lose customers, investors, and/or income, which the loss of any may lead to loss in employees jobs. The privacy risks are moderate due to them needing to protect whatever data they receive and store from customers, any data leaks could damage the company image leading to future losses. The risks from conflicts of interests are high if FairLens chooses to satisfy customers instead of providing a reliable product. The risks from the violation of rights is high due to the possibility of FairLens AI delivering a product that does not do as advertised and allows the AI systems being audited to negatively affect the people that they are used on.
 
