@@ -779,39 +779,6 @@ table.TableGrid
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:9.6pt;
-margin-left:-.25pt;line-height:150%'><b><span style='font-size:18.0pt;
-line-height:150%;font-family:"Century Gothic",sans-serif'>0: Company Summary<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:9.6pt;
-margin-left:-.25pt;text-indent:36.25pt;line-height:150%'><span
-style='font-family:"Century Gothic",sans-serif'>FairLens AI is an AI auditing
-platform that would help small businesses find bias, privacy risks, and harmful
-outputs in their AI tools before those problems affect customers or employees.
-The platform would test chatbots, hiring tools, recommendation systems, and
-other automated decisions. It would look for biased language, possible
-discrimination, data leaks, and decisions that are not clearly explained.
-FairLens would then produce plain-language reports explaining the problems it
-finds and suggesting ways to address them. Business owners, employees, job
-applicants, customers, AI vendors, and government regulators would all have an
-interest in how these reports are used. FairLens would earn revenue by selling
-its auditing service and providing ongoing maintenance and improvements.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:9.6pt;
-margin-left:-.25pt;text-indent:36.25pt;line-height:150%'><span
-style='font-family:"Century Gothic",sans-serif'>The auditing work would take
-place on secure cloud servers, and business owners would access their reports
-through a web browser. FairLens would store the information needed to perform
-audits, produce reports, and keep a record of its findings. The company would
-protect this information through encryption and limits on who can access it.
-Whenever possible, audits would use fictional examples or records with
-identifying information removed. Customers would be able to request deletion of
-their data at any time, and FairLens would explain how deletion works before
-collecting information.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:9.6pt;
-margin-left:-.25pt;line-height:150%'><span style='font-family:"Century Gothic",sans-serif'><o:p>&nbsp;</o:p></span></p>
-
 <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:15.5pt;
 margin-left:-.25pt;line-height:150%'><b><span style='font-size:18.0pt;
 line-height:150%;font-family:"Century Gothic",sans-serif'>1: ONE Objective and
