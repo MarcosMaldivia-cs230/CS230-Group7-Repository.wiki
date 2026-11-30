@@ -23,6 +23,7 @@ https://dl.acm.org/doi/10.1145/3290605.3300233
 [7]. Kevin White, Shadi Abou-Zahra, and Shawn Lawton Henry (Eds.). 2024. Writing for Web Accessibility. World Wide Web Consortium, Web Accessibility Initiative. Updated July 16, 2024. Retrieved October 21, 2026 from
 
  https://www.w3.org/WAI/tips/writing/
+
 [8] Association for Computing Machinery. 2018. ACM Code of Ethics and Professional Conduct.
 
 https://www.acm.org/code-of-ethics
