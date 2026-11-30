@@ -1,5 +1,5 @@
-FairLens AI
-0: Company Summary
+# FairLens AI
+## 0: Company Summary
 FairLens AI helps small businesses check whether their AI tools are fair and safe. It tests hiring
 systems, chatbots, and other AI tools for bias, privacy risks, and harmful results. Businesses
 receive reports explaining problems and possible improvements. Our customers are small
@@ -9,7 +9,7 @@ FairLens processes sensitive information on the business’s computers. Approved
 information may be processed in the business’s approved cloud servers. Reports are stored in the
 cloud without any unnecessary personal information and can only be accessed by authorized
 users.
-1: ONE Objective and Key Result
+## 1: ONE Objective and Key Result
 The objective of FairLens AI within the first year is to develop a trustworthy, audited AI auditing
 system, detecting 90%+ of bias cases within a test suite of known bias cases while limiting false
 positives to 10% or less. Within that report will be a thorough explanation of the methods,
@@ -21,7 +21,7 @@ regulators and organizations that protect the rights of individuals. For example
 fails to detect bias in a chatbot, customers of that business will receive incorrect answers, the
 business will quickly lose trust and the AI developer will have to fix the problem. Likewise,
 government and rights organizations are interested in avoiding and preventing discrimination.
-2: Metrics with Experimentation
+## 2: Metrics with Experimentation
 We will create a benchmark test suite containing 200 cases: 100 with known bias and 100
 without bias. These cases will include chatbots and AI hiring systems. Many of these cases will
 be chatbots and/or AI-based hiring tools. For example, a chatbot might provide differing service
@@ -35,7 +35,7 @@ will go through the cases where there is disagreement with the experts to determ
 errors. For our third metric we will publish an annual report by the end of Year 1, which will
 contain the detection rates and false positives of FairLens AI, the methods we used for testing,
 and the limitations of the system.
-3: Ethical Impact(s)/Issue(s)
+## 3: Ethical Impact(s)/Issue(s)
 One major ethical issue for FairLens AI is that our system might fail to identify bias in another
 company's AI tools. For example, a chatbot might give unfair answers to customers who speak
 different languages. A business may believe their system is fair if FairLens AI fails to catch this.
@@ -86,7 +86,7 @@ risk is of high severity because the interest of the developer to get his produc
 FairLens to get paid for it could lead to FairLens being positioned in a wrong way. Rights risk is
 of medium severity because problems with AI Reports ignored by the developer could severely
 harm users.
-FairLens AI: Financial risk is high because audits could result in losing customers. Privacy risk
+## FairLens AI: Financial risk is high because audits could result in losing customers. Privacy risk
 is mid because reports that are stored by FairLens could be exposed. Conflicting interest risk is
 high because companies that pay for the audits could later pressure FairLens to change results for
 that client. Rights risk is mid because results of inaccurate audits could contribute to
@@ -100,7 +100,7 @@ Rights protection organizations: Financial and privacy risks are small because s
 are not typically customers or data providers. The risk of conflicting interests is medium because
 businesses may claim that their AI systems are fair. The risk of rights violations is medium
 because auditing errors can make it harder to protect rights of affected individuals.
-4: Ethical Safeguards
+## 4: Ethical Safeguards
 To reduce ethical risks, FairLens AI will regularly test its system using data from different ages,
 genders, and backgrounds. This system can be reviewed by independent external AI experts and
 also by ethics specialists. These people could be found via universities or professional bodies, for
@@ -113,7 +113,7 @@ system’s limitations. These measures are based on the NIST AI Risk Management 
 cases and are false positive less than 10% of the time for known bias cases, compare against
 expert review of 50 real client systems, and provide an annual report detailing our results and
 progress along the way.
-5: References
+## 5: References
 [1] Wisconsin Supreme Court. (2016). State v. Loomis, 2016 WI 68.
 https://law.justia.com/cases/wisconsin/supreme-court/2016/2015ap000157-cr.html
 [2] Association for Computing Machinery. (2018). ACM Code of Ethics and Professional
