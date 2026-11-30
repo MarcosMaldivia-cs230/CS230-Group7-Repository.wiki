@@ -51,16 +51,20 @@ monitored and re-normed for accuracy due to changing populations and subpopulati
 mentioned earlier, this is why FairLens AI needs to be tested repeatedly and have clear
 limitations stated.
 Expected Ethical Impact Risk Table
-Stakeholder Financial Privacy Conflicting Interest Violation of Rights
-• Small business owners High Mid High Mid
-• Employees Mid High Mid High
-• Job applicants High High Mid High
-• Customers Mid High Mid High
-• AI developers Mid Mid High Mid
-• FairLens AI High Mid High Mid
-• Government regulators Low Low Mid Mid
-• Rights protection
-organizations Low Low Mid Mid
+### Expected Ethical Impact Risk Table
+
+| Stakeholder | Financial | Privacy | Conflicting Interest | Violation of Rights |
+|---|---|---|---|---|
+| Small business owners | High | Mid | High | Mid |
+| Employees | Mid | High | Mid | High |
+| Job applicants | High | High | Mid | High |
+| Customers | Mid | High | Mid | High |
+| AI developers | Mid | Mid | High | Mid |
+| FairLens AI | High | Mid | High | Mid |
+| Government regulators | Low | Low | Mid | Mid |
+| Rights protection organizations | Low | Low | Mid | Mid |
+
+
 Small business owners: Financial risk – loss of money due to incorrect audit results; Privacy risk
 – business data exposure; Conflicting interest risk – business owner’s interest in getting positive
 audit results; Rights risk – audit results inaccuracy may lead to unfair treatment.
@@ -86,7 +90,7 @@ risk is of high severity because the interest of the developer to get his produc
 FairLens to get paid for it could lead to FairLens being positioned in a wrong way. Rights risk is
 of medium severity because problems with AI Reports ignored by the developer could severely
 harm users.
-## FairLens AI: Financial risk is high because audits could result in losing customers. Privacy risk
+FairLens AI: Financial risk is high because audits could result in losing customers. Privacy risk
 is mid because reports that are stored by FairLens could be exposed. Conflicting interest risk is
 high because companies that pay for the audits could later pressure FairLens to change results for
 that client. Rights risk is mid because results of inaccurate audits could contribute to
