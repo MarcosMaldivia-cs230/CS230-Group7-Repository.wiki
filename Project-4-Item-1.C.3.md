@@ -108,7 +108,7 @@ because auditing errors can make it harder to protect rights of affected individ
 To reduce ethical risks, FairLens AI will regularly test its system using data from different ages,
 genders, and backgrounds. This system can be reviewed by independent external AI experts and
 also by ethics specialists. These people could be found via universities or professional bodies, for
-example via ACM [2]. To implement the necessary FairLens safeguards, for example, we would
+example via ACM [8]. To implement the necessary FairLens safeguards, for example, we would
 test various AI systems on examples containing bias as well as on examples not containing any
 bias. Our developers will correct any mistakes the system makes and continue to test it. In the
 meantime, private data will be strictly protected. Also, in every audit report, we will explain the
@@ -117,10 +117,3 @@ system’s limitations. These measures are based on the NIST AI Risk Management 
 cases and are false positive less than 10% of the time for known bias cases, compare against
 expert review of 50 real client systems, and provide an annual report detailing our results and
 progress along the way.
-## 5: References
-[1] Wisconsin Supreme Court. (2016). State v. Loomis, 2016 WI 68.
-https://law.justia.com/cases/wisconsin/supreme-court/2016/2015ap000157-cr.html
-[2] Association for Computing Machinery. (2018). ACM Code of Ethics and Professional
-Conduct. https://www.acm.org/code-of-ethics
-[3] National Institute of Standards and Technology. (2023). Artificial Intelligence Risk
-Management Framework (AI RMF 1.0). https://doi.org/10.6028/NIST.AI.100-
