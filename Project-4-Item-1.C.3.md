@@ -1,14 +1,5 @@
 # FairLens AI
-## 0: Company Summary
-FairLens AI helps small businesses check whether their AI tools are fair and safe. It tests hiring
-systems, chatbots, and other AI tools for bias, privacy risks, and harmful results. Businesses
-receive reports explaining problems and possible improvements. Our customers are small
-business owners and managers. Other affected people include employees, job applicants,
-customers, and developers. For example, a hiring AI could unfairly reject qualified applicants.
-FairLens processes sensitive information on the business’s computers. Approved testing
-information may be processed in the business’s approved cloud servers. Reports are stored in the
-cloud without any unnecessary personal information and can only be accessed by authorized
-users.
+
 ## 1: ONE Objective and Key Result
 The objective of FairLens AI within the first year is to develop a trustworthy, audited AI auditing
 system, detecting 90%+ of bias cases within a test suite of known bias cases while limiting false
